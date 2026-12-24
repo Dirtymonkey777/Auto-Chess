@@ -5,8 +5,6 @@ Auto Chess is a chess assistant that displays the best moves on-screen in real t
 
 WATCH THE TUTORIAL FROM YOUTUBE ( https://www.youtube.com/watch?v=uCRmt-ZyCC0 )
 
-
-
 <p align="center">
-  <img src="assets/logo.png" alt="Auto Chess" width="100%">
+  <img src="logo.png" alt="Auto Chess by dirtymonkey777" width="100%">
 </p>
